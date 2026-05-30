@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class Sistema {
 
     // Metodo para verificar si un numero es par o impar
     public static String verificarNumero(int numero) {
@@ -22,8 +22,30 @@ public class Main {
         }
     }
 
+    // Metodo simulado para validar usuario y contrasena
+    public static boolean validarUsuario(String usuario, String contrasena) {
+        String usuarioCorrecto = "admin";
+        String contrasenaCorrecta = "1234";
+
+        return usuario.equals(usuarioCorrecto) && contrasena.equals(contrasenaCorrecta);
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+
+        System.out.print("Ingrese usuario: ");
+        String usuario = sc.nextLine();
+
+        System.out.print("Ingrese contrasena: ");
+        String contrasena = sc.nextLine();
+
+        if (!validarUsuario(usuario, contrasena)) {
+            System.out.println("Usuario o contrasena incorrectos.");
+            sc.close();
+            return;
+        }
+
+        System.out.println("Acceso permitido.");
 
         System.out.print("Ingrese un numero: ");
         int numero = sc.nextInt();
