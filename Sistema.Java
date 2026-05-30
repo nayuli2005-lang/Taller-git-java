@@ -24,8 +24,8 @@ public class Sistema {
 
     // Metodo simulado para validar usuario y contrasena
     public static boolean validarUsuario(String usuario, String contrasena) {
-        String usuarioCorrecto = "admin";
-        String contrasenaCorrecta = "1234";
+        String usuarioCorrecto = "Rodrigo";
+        String contrasenaCorrecta = "Mor123";
 
         return usuario.equals(usuarioCorrecto) && contrasena.equals(contrasenaCorrecta);
     }
